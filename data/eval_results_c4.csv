@@ -1,0 +1,286 @@
+﻿id,category,config,question,ground_truth,ai_answer,top_rerank_score,correct,citation_ok,hallucination
+Q001,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tốc độ thiết kế của đường ô tô cấp III đồng bằng theo TCVN 4054:2005 là bao nhiêu?,80 km/h,"Tốc độ thiết kế của đường ô tô cấp III địa hình đồng bằng và đồi là 80 km/h (Nguồn: TCVN 4054:2005, Mục 3.5).",5.836,1,0,1
+Q002,Tra_cuu,C4_Hybrid_Rerank_Threshold,Độ dốc dọc lớn nhất của đường ô tô cấp III đồng bằng (Vtk = 80 km/h) là bao nhiêu phần trăm?,5%,"Độ dốc dọc lớn nhất của đường cấp III đồng bằng (Vtk = 80 km/h) là 5%. 
+
+(Nguồn: TCVN 4054:2005, Bảng 15)",-0.093,1,0,1
+Q003,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều rộng một làn xe của đường ô tô cấp III đồng bằng theo TCVN 4054:2005 là bao nhiêu mét?,"3,5 m",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,6.594,0,0,0
+Q004,Tra_cuu,C4_Hybrid_Rerank_Threshold,Bán kính đường cong nằm tối thiểu thông thường ứng với tốc độ thiết kế 80 km/h là bao nhiêu?,400 m (tối thiểu giới hạn là 250 m),"Bán kính đường cong nằm tối thiểu thông thường ứng với tốc độ thiết kế 80 km/h là 400 m.
+
+(Nguồn: TCVN 4054:2005, Điều/Mục 5.3)",2.49,1,1,0
+Q005,Tra_cuu,C4_Hybrid_Rerank_Threshold,"Theo TCVN 4054:2005, đường ô tô được phân thành mấy cấp kỹ thuật?","6 cấp kỹ thuật: cấp I, II, III, IV, V và VI.","Theo TCVN 4054:2005, đường ô tô được phân thành 7 cấp kỹ thuật: Cao tốc, Cấp I, Cấp II, Cấp III, Cấp IV, Cấp V và Cấp VI. (Nguồn: TCVN 4054:2005, Mục 3.4)",8.159,0,0,1
+Q006,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tốc độ thiết kế của đường ô tô cấp I đồng bằng theo TCVN 4054:2005 là bao nhiêu?,120 km/h,"Tốc độ thiết kế của đường ô tô cấp I ở địa hình đồng bằng là 120 km/h. (Nguồn: TCVN 4054:2005, Mục 3.5).",6.396,1,0,0
+Q007,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tốc độ thiết kế của đường ô tô cấp II đồng bằng theo TCVN 4054:2005 là bao nhiêu?,100 km/h,"Tốc độ thiết kế của đường ô tô cấp II đồng bằng là 100 km/h. 
+
+(Nguồn: TCVN 4054:2005, Điều 3.5 Bảng 4)",6.808,1,0,1
+Q008,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tốc độ thiết kế của đường ô tô cấp III miền núi theo TCVN 4054:2005 là bao nhiêu?,60 km/h,"Tốc độ thiết kế của đường ô tô cấp III miền núi là 60 km/h. (Nguồn: TCVN 4054:2005, Bảng 7 − Chiều rộng tối thiểu các bộ phận trên mặt cắt ngang cho địa hình vùng núi)",6.693,1,0,0
+Q009,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tốc độ thiết kế của đường ô tô cấp IV đồng bằng và cấp IV miền núi là bao nhiêu?,Cấp IV đồng bằng là 60 km/h; cấp IV miền núi là 40 km/h.,"Tốc độ thiết kế của đường ô tô cấp IV đồng bằng là 60 km/h và cấp IV miền núi là 40 km/h. 
+
+(Nguồn: TCVN 4054:2005, Bảng 4 − Tốc độ thiết kế của các cấp đường)",2.814,1,1,0
+Q010,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tốc độ thiết kế của đường ô tô cấp V đồng bằng và cấp V miền núi là bao nhiêu?,Cấp V đồng bằng là 40 km/h; cấp V miền núi là 30 km/h.,"Tốc độ thiết kế của đường ô tô cấp V đồng bằng là 30 km/h và cấp V miền núi là 30 km/h. (Nguồn: TCVN 4054:2005, Mục 3.5 - Bảng 4 − Tốc độ thiết kế của các cấp đường)",1.133,0,0,1
+Q011,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tốc độ thiết kế của đường ô tô cấp VI đồng bằng và cấp VI miền núi là bao nhiêu?,Cấp VI đồng bằng là 30 km/h; cấp VI miền núi là 20 km/h.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,2.369,0,0,0
+Q012,Tra_cuu,C4_Hybrid_Rerank_Threshold,Số làn xe tối thiểu của đường ô tô cấp I theo TCVN 4054:2005 là bao nhiêu?,6 làn xe.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,7.393,0,0,0
+Q013,Tra_cuu,C4_Hybrid_Rerank_Threshold,Số làn xe tối thiểu của đường ô tô cấp II theo TCVN 4054:2005 là bao nhiêu?,4 làn xe.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,7.591,0,0,0
+Q014,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều rộng một làn xe của đường ô tô cấp I và cấp II theo TCVN 4054:2005 là bao nhiêu?,"3,75 m",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,7.693,0,0,0
+Q015,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều rộng một làn xe của đường ô tô cấp IV đồng bằng là bao nhiêu mét?,"3,5 m (cấp IV miền núi là 3,0 m).",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,2.658,0,0,0
+Q016,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều rộng nền đường của đường ô tô cấp III đồng bằng theo TCVN 4054:2005 là bao nhiêu?,"12,0 m",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,5.849,0,0,0
+Q017,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều rộng nền đường của đường ô tô cấp III miền núi theo TCVN 4054:2005 là bao nhiêu?,"9,0 m","Chiều rộng nền đường của đường ô tô cấp III miền núi là 9,00 m. (Nguồn: TCVN 4054:2005, Bảng 7 − Chiều rộng tối thiểu các bộ phận trên mặt cắt ngang cho địa hình vùng núi)",6.847,1,0,1
+Q018,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều rộng nền đường của đường ô tô cấp IV đồng bằng và cấp IV miền núi là bao nhiêu?,"Cấp IV đồng bằng là 9,0 m; cấp IV miền núi là 7,5 m.",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,3.588,0,0,0
+Q019,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều rộng nền đường tối thiểu của đường cấp VI miền núi theo TCVN 4054:2005 là bao nhiêu?,"6,0 m (mặt đường 3,5 m, 1 làn xe).","Chiều rộng nền đường tối thiểu của đường cấp VI miền núi theo TCVN 4054:2005 là 6,00 m. (Nguồn: TCVN 4054:2005, Bảng 7 − Chiều rộng tối thiểu các bộ phận trên mặt cắt ngang cho địa hình vùng núi)",7.478,1,0,0
+Q020,Tra_cuu,C4_Hybrid_Rerank_Threshold,Độ dốc ngang mặt đường bê tông nhựa và bê tông xi măng trên đoạn thẳng quy định bằng bao nhiêu?,"Từ 1,5% đến 2,0% (thông thường lấy 2%).","Độ dốc ngang của mặt đường bê tông nhựa và bê tông xi măng trên đoạn thẳng được quy định từ 1,5% đến 2,0%. (Nguồn: TCVN 4054:2005, Bảng 9 − Độ dốc ngang các yếu tố của mặt cắt ngang)",1.756,1,0,1
+Q021,Tra_cuu,C4_Hybrid_Rerank_Threshold,Độ dốc ngang lề đường không gia cố (lề đất) quy định trong TCVN 4054:2005 là bao nhiêu?,Từ 4% đến 6%.,"Độ dốc ngang phần lề không gia cố quy định trong TCVN 4054:2005 là từ 4,0% đến 6,0%. (Nguồn: TCVN 4054:2005, Bảng 9 − Độ dốc ngang các yếu tố của mặt cắt ngang)",5.413,1,0,1
+Q022,Tra_cuu,C4_Hybrid_Rerank_Threshold,"Tĩnh không chiều cao tối thiểu của đường ô tô cấp I, II, III theo TCVN 4054:2005 là bao nhiêu?","4,75 m","Chiều cao tĩnh không của đường cấp I, II, III là $H = 4,75\text{ m}$ (chiều cao tính từ điểm cao nhất của phần xe chạy) và $h = 4,00\text{ m}$ (phần cao tĩnh không ở mép ngoài của lề). 
+
+(Nguồn: TCVN 4054:2005, Mục 4.10)",8.626,1,0,1
+Q023,Tra_cuu,C4_Hybrid_Rerank_Threshold,"Tĩnh không chiều cao tối thiểu của đường ô tô cấp IV, V, VI theo TCVN 4054:2005 là bao nhiêu?","4,50 m","Tĩnh không chiều cao tối thiểu ($H$) là 4,50 m và phần cao tĩnh không ở mép ngoài của lề ($h$) là 4,00 m với đường các cấp còn lại (bao gồm cấp IV, V, VI).
+
+(Nguồn: TCVN 4054:2005, Điều 4.10)",7.351,1,0,1
+Q024,Tra_cuu,C4_Hybrid_Rerank_Threshold,Bán kính đường cong nằm tối thiểu giới hạn ứng với tốc độ thiết kế 100 km/h là bao nhiêu?,400 m (thông thường là 700 m).,"Bán kính đường cong nằm tối thiểu giới hạn ứng với tốc độ thiết kế 100 km/h là 400 m.
+
+(Nguồn: TCVN 4054:2005, Mục 5.3.1 - Bảng 11)",4.297,1,0,1
+Q025,Tra_cuu,C4_Hybrid_Rerank_Threshold,Bán kính đường cong nằm tối thiểu giới hạn ứng với tốc độ thiết kế 60 km/h là bao nhiêu?,125 m (thông thường là 250 m).,"Bán kính đường cong nằm tối thiểu giới hạn ứng với tốc độ thiết kế 60 km/h là 125 m. (Nguồn: TCVN 4054:2005, Điều 5.3)",4.613,1,0,0
+Q026,Tra_cuu,C4_Hybrid_Rerank_Threshold,Bán kính đường cong nằm tối thiểu giới hạn ứng với tốc độ thiết kế 40 km/h là bao nhiêu?,60 m (thông thường là 125 m).,"Bán kính đường cong nằm tối thiểu giới hạn ứng với tốc độ thiết kế 40 km/h là 60 m. (Nguồn: TCVN 4054:2005, Mục 5.3.1)",2.705,1,1,0
+Q027,Tra_cuu,C4_Hybrid_Rerank_Threshold,Độ dốc siêu cao lớn nhất cho phép trên đường ô tô theo TCVN 4054:2005 là bao nhiêu?,8% (trường hợp bình thường không quá 7% hoặc 8% tùy tốc độ thiết kế).,"Độ dốc siêu cao lớn nhất không quá 8 %.
+
+(Nguồn: TCVN 4054:2005, Điều 5.5.1)",5.738,1,0,0
+Q028,Tra_cuu,C4_Hybrid_Rerank_Threshold,Khi bán kính đường cong nằm nhỏ hơn bao nhiêu mét thì phải mở rộng phần xe chạy trên đường cong?,Khi bán kính đường cong nằm nhỏ hơn 250 m.,"Khi bán kính đường cong nằm nhỏ hơn hoặc bằng 250 m thì phần xe chạy yêu cầu phải mở rộng. (Nguồn: TCVN 4054:2005, Điều 5.4.1)",5.496,0,0,1
+Q029,Tra_cuu,C4_Hybrid_Rerank_Threshold,Khi nào bắt buộc phải bố trí đường cong chuyển tiếp giữa đoạn thẳng và đường cong tròn?,Khi tốc độ thiết kế >= 60 km/h và bán kính đường cong nằm nhỏ hơn trị số quy định (hoặc khi cần bố trí siêu cao).,"Khi tốc độ thiết kế lớn hơn hoặc bằng 60 km/h (Vtk ≥ 60 km/h), bắt buộc phải bố trí đường cong chuyển tiếp để nối từ đường thẳng vào đường cong tròn và ngược lại. (Nguồn: TCVN 4054:2005, Mục 5.2.1 và 5.6.1).",3.164,1,0,1
+Q030,Tra_cuu,C4_Hybrid_Rerank_Threshold,Độ dốc dọc lớn nhất của đường ô tô cấp I (Vtk = 120 km/h) là bao nhiêu phần trăm?,3%,"Độ dốc dọc lớn nhất của đường ô tô cấp I (tốc độ thiết kế $V_{tk} = 120$ km/h, địa hình đồng bằng theo Bảng 15 và Bảng 4) là 3%.
+
+(Nguồn: TCVN 4054:2005, 5.7.1)",0.684,1,0,1
+Q031,Tra_cuu,C4_Hybrid_Rerank_Threshold,Độ dốc dọc lớn nhất của đường ô tô cấp II (Vtk = 100 km/h) là bao nhiêu phần trăm?,4%,"Độ dốc dọc lớn nhất của đường ô tô cấp II đi qua địa hình đồng bằng (với tốc độ thiết kế $V_{tk} = 100$ km/h) là 4 %.
+
+(Nguồn: TCVN 4054:2005, Điều 5.7, Bảng 15)",1.24,1,0,1
+Q032,Tra_cuu,C4_Hybrid_Rerank_Threshold,Độ dốc dọc lớn nhất của đường ô tô cấp III miền núi (Vtk = 60 km/h) là bao nhiêu?,7%,"Độ dốc dọc lớn nhất của đường ô tô cấp III miền núi (Vtk = 60 km/h) là 8%. (Nguồn: TCVN 4054:2005, Điều/Mục: 5.7 Dốc dọc - Bảng 15)",1.495,0,0,1
+Q033,Tra_cuu,C4_Hybrid_Rerank_Threshold,Độ dốc dọc lớn nhất của đường ô tô cấp IV miền núi (Vtk = 40 km/h) là bao nhiêu?,8%,"Độ dốc dọc lớn nhất của đường ô tô cấp IV miền núi (tốc độ thiết kế $V_{tk} = 40$ km/h) là 8%. (Nguồn: TCVN 4054:2005, Điều 5.7)",1.35,1,0,0
+Q034,Tra_cuu,C4_Hybrid_Rerank_Threshold,Độ dốc dọc lớn nhất của đường ô tô cấp VI miền núi (Vtk = 20 km/h) là bao nhiêu?,11%,"Độ dốc dọc lớn nhất của đường ô tô cấp V miền núi (Vtk = 20 km/h) là 11%. (Nguồn: TCVN 4054:2005, Điều/Mục: 5.7 Dốc dọc - Bảng 15).",0.933,0,0,1
+Q035,Tra_cuu,C4_Hybrid_Rerank_Threshold,Độ dốc dọc tối thiểu ở các đoạn nền đào hoặc có rãnh biên theo TCVN 4054:2005 là bao nhiêu?,"0,5% (trường hợp khó khăn không nhỏ hơn 0,3%).","Độ dốc dọc tối thiểu trong đường đào là 0,5% (khi khó khăn là 0,3% và đoạn dốc này không kéo dài quá 50 m); đồng thời độ dốc lòng rãnh biên không được nhỏ hơn 0,5% và trong trường hợp đặc biệt cho phép lấy bằng 0,3%.
+
+(Nguồn: TCVN 4054:2005, Điều 5.7.4 và 9.3.3)",6.783,1,0,1
+Q036,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tầm nhìn hãm xe S1 tối thiểu ứng với tốc độ thiết kế 80 km/h theo TCVN 4054:2005 là bao nhiêu?,100 m,"Tầm nhìn hãm xe $S_1$ tối thiểu ứng với tốc độ thiết kế 80 km/h là 100 m. 
+
+(Nguồn: TCVN 4054:2005, Mục 5.1 Tầm nhìn - Bảng 10)",6.252,1,0,1
+Q037,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tầm nhìn hãm xe S1 tối thiểu ứng với tốc độ thiết kế 60 km/h là bao nhiêu?,75 m,"Tầm nhìn hãm xe $S_1$ tối thiểu ứng với tốc độ thiết kế 60 km/h là 75 m. 
+
+(Nguồn: TCVN 4054:2005, Điều/Mục: 5.1 Tầm nhìn)",3.706,1,1,0
+Q038,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tầm nhìn vượt xe tối thiểu ứng với tốc độ thiết kế 80 km/h theo TCVN 4054:2005 là bao nhiêu?,550 m,"Tầm nhìn vượt xe tối thiểu ứng với tốc độ thiết kế 80 km/h là 550 m. (Nguồn: TCVN 4054:2005, Mục 5.1).",5.296,1,0,0
+Q039,Tra_cuu,C4_Hybrid_Rerank_Threshold,Bán kính đường cong đứng lồi tối thiểu thông thường ứng với tốc độ thiết kế 80 km/h là bao nhiêu?,5000 m (tối thiểu giới hạn là 4000 m).,"Bán kính đường cong đứng lồi tối thiểu thông thường ứng với tốc độ thiết kế 80 km/h là 5 000 m. 
+
+(Nguồn: TCVN 4054:2005, Điều 5.8)",4.15,1,0,0
+Q040,Tra_cuu,C4_Hybrid_Rerank_Threshold,Bán kính đường cong đứng lõm tối thiểu thông thường ứng với tốc độ thiết kế 80 km/h là bao nhiêu?,3000 m (tối thiểu giới hạn là 2000 m).,"Bán kính đường cong đứng lõm tối thiểu thông thường ứng với tốc độ thiết kế 80 km/h là 3.000 m. 
+
+(Nguồn: TCVN 4054:2005, Mục 5.8.2 - Bảng 19)",4.134,1,0,0
+Q041,Tra_cuu,C4_Hybrid_Rerank_Threshold,"Tần suất lũ thiết kế đối với nền đường và công trình thoát nước nhỏ của đường cấp I, II là bao nhiêu?",1% (chu kỳ lặp lại 100 năm).,"Theo TCVN 4054:2005, tần suất lũ thiết kế đối với nền đường, kè (theo tần suất tính toán cầu hoặc cống) và cầu nhỏ, cống của đường cấp I, II như sau:
+
+- Nền đường, kè: Theo tần suất tính toán cầu hoặc cống.
+- Cầu nhỏ, cống: 2%.
+
+(Nguồn: TCVN 4054:2005, Điều 10)",3.388,0,0,1
+Q042,Tra_cuu,C4_Hybrid_Rerank_Threshold,"Tần suất lũ thiết kế đối với cầu nhỏ và cống trên đường cấp III, IV là bao nhiêu?",4% (chu kỳ lặp lại 25 năm).,"Tần suất lũ thiết kế đối với cầu nhỏ và cống trên đường cấp III đến VI là 4% (đơn vị tính bằng phần trăm).
+
+(Nguồn: TCVN 4054:2005, Điều 10)",4.599,1,0,0
+Q043,Tra_cuu,C4_Hybrid_Rerank_Threshold,Lưu lượng xe thiết kế quy đổi (xe con/ngày đêm) của đường ô tô cấp III theo TCVN 4054:2005 là bao nhiêu?,Trên 3000 xe con/ngày đêm (đến 6000 xe con/ngày đêm).,"Lưu lượng xe thiết kế quy đổi của đường ô tô cấp III là > 3 000 (xe con quy đổi/ngày đêm). (Nguồn: TCVN 4054:2005, Mục 3.4 - Bảng 3)",6.081,1,0,0
+Q044,Tra_cuu,C4_Hybrid_Rerank_Threshold,"Khi thiết kế dải phân cách giữa cho đường cấp I, II, chiều rộng tối thiểu của dải phân cách là bao nhiêu?","Tối thiểu 1,5 m (gồm phần dải giữa và 2 dải an toàn hai bên).","Khi thiết kế dải phân cách giữa cho đường cấp I, II, chiều rộng tối thiểu của dải phân cách tùy thuộc vào cấu tạo: nếu dải phân cách được cấu tạo bằng dải phân cách bê tông đúc sẵn hoặc xây đá vỉa, có lớp phủ và không bố trí trụ (cột) công trình thì áp dụng trị số tối thiểu là 3,00 m (cho đường cấp I) và 1,50 m (cho đường cấp II); các trường hợp khác phải bảo đảm chiều rộng dải phân cách theo quy định ở điều 4.4. (Nguồn: TCVN 4054:2005, Điều/Mục: 4.1)",3.346,0,0,1
+Q045,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều cao mắt người lái xe tính toán tầm nhìn trong TCVN 4054:2005 được lấy bằng bao nhiêu?,"1,0 m (hoặc 1,2 m tùy hạng mục, chiều cao chướng ngại vật là 0,1 m).","Chiều cao mắt người lái xe tính toán tầm nhìn được lấy bằng 1,00 m. 
+
+(Nguồn: TCVN 4054:2005, 5.1 Tầm nhìn)",3.725,1,1,0
+Q046,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hoạt tải xe thiết kế HL-93 theo TCVN 11823:2017 gồm những thành phần nào?,Gồm tổ hợp của (xe tải thiết kế hoặc xe hai trục thiết kế) kết hợp với tải trọng làn thiết kế.,"Hoạt tải xe ôtô thiết kế HL-93 gồm một tổ hợp của:
+- Xe tải thiết kế hoặc xe 2 trục thiết kế, và
+- Tải trọng làn thiết kế.
+
+(Nguồn: TCVN 11823:2017, Điều 6.1.2.1)",10.72,1,1,0
+Q047,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tải trọng làn thiết kế theo TCVN 11823:2017 có cường độ phân bố đều bằng bao nhiêu?,"9,3 N/mm (hoặc 9,3 kN/m) phân bố đều theo chiều dọc trên bề rộng 3000 mm.","Tải trọng làn thiết kế gồm tải trọng 9,3N/mm phân bố đều theo chiều dọc, và theo chiều ngang cầu được giả thiết là phân bố đều trên chiều rộng 3000mm. (Nguồn: TCVN 11823:2017, _6.1.2.4 Ti trng làn thit k_)",9.989,1,1,0
+Q048,Tra_cuu,C4_Hybrid_Rerank_Threshold,Trọng lượng các trục của xe tải thiết kế HL-93 theo TCVN 11823:2017 là bao nhiêu?,"Trục trước 35 kN, hai trục sau mỗi trục 145 kN.","Trọng lượng và khoảng cách các trục và bánh xe của xe tải thiết kế phải lấy theo Hình 1 (với các tải trọng trục là 35 kN, 145 kN và 145 kN; trong đó cự ly giữa 2 trục 145.000N phải thay đổi giữa 4300 và 9000mm). Đối với các cầu trên các tuyến đường cấp IV và thấp hơn, có thể điều chỉnh tải trọng trục cho trong Hình 1 nhân với hệ số 0,50 hoặc 0,65 nếu có yêu cầu. (Nguồn: TCVN 11823:2017, Điều _6.1.2.2 Xe t_ a _i thi_ <e _t k_ <e).",8.474,1,1,0
+Q049,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số xung kích IM áp dụng cho trạng thái giới hạn mỏi và đứt gãy của cấu kiện cầu là bao nhiêu phần trăm?,15%,"Hệ số xung kích IM áp dụng cho trạng thái giới hạn mỏi và nứt gẫy của tất cả cấu kiện khác là 15%. (Nguồn: TCVN 11823:2017, Điều 6.2.1 Tổng quỏt)",6.412,1,0,0
+Q050,Tra_cuu,C4_Hybrid_Rerank_Threshold,Bộ tiêu chuẩn TCVN 11823:2017 về Thiết kế cầu đường bộ gồm bao nhiêu phần?,Gồm 14 phần (từ Phần 1 đến Phần 14).,"Bộ tiêu chuẩn Thiết kế cầu đường bộ TCVN 11823:2017 bao gồm 12 phần. (Nguồn: TCVN 11823:2017, LỜI NÓI ĐẦU)",10.698,0,0,1
+Q051,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tuổi thọ thiết kế tối thiểu của cầu đường bộ theo TCVN 11823:2017 là bao nhiêu năm?,100 năm.,"Tuổi thọ thiết kế của kết cấu cầu theo tiêu chuẩn thiết kế cầu là 100 năm. (Nguồn: TCVN 11823:2017, Điều/Mục 3.5 Tuổi thọ thiết kế ( Design Life))",8.103,1,1,0
+Q052,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số điều chỉnh tải trọng ηi trong phương trình trạng thái giới hạn của TCVN 11823-1:2017 phụ thuộc vào những yếu tố nào?,"Phụ thuộc vào độ dẻo (ηD), độ dư (ηR) và tầm quan trọng khai thác (ηI).","Hệ số điều chỉnh tải trọng $\eta_i$ liên quan đến tính dẻo, tính dư và tầm quan trọng trong khai th포. (Nguồn: TCVN 11823:2017, Điều/Mục: 4.2.1 Tổng quỏt)",5.657,1,0,0
+Q053,Tra_cuu,C4_Hybrid_Rerank_Threshold,Giá trị tối thiểu của hệ số điều chỉnh tải trọng ηi đối với tải trọng gây hiệu ứng bất lợi lớn nhất là bao nhiêu?,"Không nhỏ hơn 0,95.","Giá trị tối thiểu của hệ số điều chỉnh tải trọng $\eta_i$ đối với tải trọng gây hiệu ứng bất lợi lớn nhất phải lớn hơn hoặc bằng 0,95 ($\eta_i \ge 0,95$).
+
+(Nguồn: TCVN 11823:2017, Điều/Mục: 4.2.1 Tổng quỏt)",4.029,1,0,0
+Q054,Tra_cuu,C4_Hybrid_Rerank_Threshold,Khoảng cách giữa trục trước và trục giữa của xe tải thiết kế HL-93 là bao nhiêu?,"4300 mm (4,3 m).","Cự ly giữa 2 trục 145 kN của xe tải thiết kế phải thay đổi trong khoảng từ 4300 mm đến 9000 mm để gây ra ứng lực lớn nhất (Nguồn: 22TCN 272-05, Điều 3.6.1.2.2. (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)).",1.446,1,0,1
+Q055,Tra_cuu,C4_Hybrid_Rerank_Threshold,Khoảng cách giữa hai trục sau (145 kN) của xe tải thiết kế HL-93 thay đổi trong phạm vi nào?,Từ 4300 mm đến 9000 mm để gây ra hiệu ứng lực lớn nhất.,"Khoảng cách giữa hai trục 145 kN của xe tải thiết kế phải thay đổi trong khoảng từ 4300 mm đến 9000 mm để gây ra ứng lực lớn nhất. 
+
+(Nguồn: 22TCN 272-05, Điều 3.6.1.2.2. Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017; TCVN 11823:2017, Điều 6.1.2.2)",4.551,1,1,0
+Q056,Tra_cuu,C4_Hybrid_Rerank_Threshold,Xe hai trục thiết kế trong mô hình HL-93 theo TCVN 11823-3:2017 gồm hai trục nặng bao nhiêu và cách nhau bao xa?,"Mỗi trục nặng 110 kN, khoảng cách giữa hai trục là 1200 mm.","Xe hai trục thiết kế gồm một cặp trục 110.000N cách nhau 1200mm. (Nguồn: TCVN 11823:2017, _6.1.2.3 Xe hai tr_ u _c thi_ <e _t k_ <e)",6.514,1,1,0
+Q057,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số xung kích IM cho tất cả các trạng thái giới hạn khác (trừ mỏi và mối nối bản mặt cầu) là bao nhiêu?,33%,"Hệ số xung kích IM cho tất cả các trạng thái giới hạn khác (trừ trạng thái giới hạn mỏi và mối nối bản mặt cầu) như sau:
+- Đối với tiêu chuẩn 22TCN 272-05: Giá trị IM là 25% (Nguồn: 22TCN 272-05, Điều 3.6.2.1. Tổng quát). (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017).
+- Đối với tiêu chuẩn TCVN 11823:2017: Giá trị IM là 33% (Nguồn: TCVN 11823:2017, Điều 6.2.1 Tổng quát).",6.07,1,1,0
+Q058,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số xung kích IM áp dụng cho mối nối bản mặt cầu (khe co giãn) ở mọi trạng thái giới hạn là bao nhiêu?,75%,"Hệ số xung kích IM áp dụng cho mối nối bản mặt cầu ở tất cả các trạng thái giới hạn là 75%. 
+
+(Nguồn: 22TCN 272-05, Điều _6. Lực xung kích (IM)_ và 3.6.2.1; TCVN 11823:2017, Điều 6.2.1)
+
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",4.342,1,1,0
+Q059,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số xung kích IM có áp dụng cho tải trọng làn thiết kế và tải trọng người đi bộ không?,Không áp dụng cho tải trọng làn thiết kế và tải trọng người đi bộ.,"Lực xung kích không được áp dụng cho tải trọng bộ hành hoặc tải trọng làn thiết kế (Nguồn: 22TCN 272-05, Điều 3.6.2.1. Tổng quát). 
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",6.125,1,0,1
+Q060,Tra_cuu,C4_Hybrid_Rerank_Threshold,"Hệ số làn xe m trong TCVN 11823-3:2017 ứng với 1 làn, 2 làn, 3 làn và từ 4 làn trở lên bằng bao nhiêu?","1 làn: 1,20; 2 làn: 1,00; 3 làn: 0,85; >= 4 làn: 0,65.","Dựa trên các tiêu chuẩn đã tra cứu, hệ số làn xe $m$ ứng với số làn chất tải được quy định như sau:
+- 1 làn: $1,20$
+- 2 làn: $1,00$
+- 3 làn: $0,85$
+- $> 3$ làn (từ 4 làn trở lên): $0,65$
+
+(Nguồn: TCVN 11823:2017, _6.1.1.2 Hệ số làn xe_)",3.152,1,1,0
+Q061,Tra_cuu,C4_Hybrid_Rerank_Threshold,Tải trọng người đi bộ (PL) trên lề người đi có bề rộng lớn hơn 600 mm theo TCVN 11823-3:2017 là bao nhiêu?,"3,0 x 10^-3 MPa (tức 3,0 kN/m2).","Đối với tất cả đường bộ hành rộng hơn 600 mm, tải trọng người đi bộ phải lấy bằng $3\times10^{-3}$ MPa và phải tính đồng thời cùng hoạt tải xe thiết kế. (Nguồn: TCVN 11823:2017, Điều 6.1.6)",5.691,1,1,0
+Q062,Tra_cuu,C4_Hybrid_Rerank_Threshold,Lực hãm xe BR theo TCVN 11823-3:2017 được tính bằng giá trị lớn nhất của những đại lượng nào?,"25% trọng lượng trục của xe tải hoặc xe hai trục thiết kế, hoặc 5% của xe tải/xe hai trục cộng tải trọng làn.","Lực hãm xe BR được lấy bằng giá trị lớn hơn giữa các đại lượng sau:
+- 25% trọng lượng các trục xe của xe tải hoặc xe hai trục thiết kế, hoặc
+- 5% của xe tải thiết kế cộng tải trọng làn hoặc 5% trọng lượng của xe hai trục thiết kế cộng tải trọng làn.
+
+(Nguồn: TCVN 11823:2017, Điều 6.4)",4.468,1,1,0
+Q063,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều cao đặt lực hãm xe BR so với mặt đường là bao nhiêu?,1800 mm phía trên mặt đường.,"Chiều cao đặt lực hãm xe BR so với mặt đường là 1.800mm (Nguồn: TCVN 11823:2017, Điều 6.4). 
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",2.001,1,1,0
+Q064,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số tải trọng của tĩnh tải kết cấu DC (lớn nhất và nhỏ nhất) ở trạng thái giới hạn Cường độ I là bao nhiêu?,"Lớn nhất: 1,25; nhỏ nhất: 0,90.","Theo các tiêu chuẩn đã tra cứu, hệ số tải trọng của tĩnh tải kết cấu DC (lớn nhất và nhỏ nhất) được quy định như sau:
+- Giá trị lớn nhất: 1,25
+- Giá trị nhỏ nhất: 0,90
+
+(Nguồn: 22TCN 272-05, Bảng 3.4.1-2 - Hệ số tải trọng dùng cho tải trọng thường xuyên, $\gamma_p$) *(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",1.533,1,0,1
+Q065,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số tải trọng của lớp phủ mặt cầu DW (lớn nhất và nhỏ nhất) ở trạng thái giới hạn Cường độ I là bao nhiêu?,"Lớn nhất: 1,50; nhỏ nhất: 0,65.","Hệ số tải trọng của lớp phủ mặt cầu DW (lớn nhất và nhỏ nhất) là:
+- Lớn nhất: 1,50
+- Nhỏ nhất: 0,65
+
+(Nguồn: 22TCN 272-05, Bảng 3.4.1-2)
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",1.373,1,0,1
+Q066,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số tải trọng của hoạt tải xe LL ở trạng thái giới hạn Cường độ I là bao nhiêu?,"1,75","Hệ số tải trọng của hoạt tải xe LL ở trạng thái giới hạn Cường độ I là 1,75. 
+
+(Nguồn: 22TCN 272-05, Bảng 3.4.1-1- Tổ hợp và hệ số tải trọng) 
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",6.42,1,0,1
+Q067,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số tải trọng của hoạt tải xe LL ở trạng thái giới hạn Sử dụng I là bao nhiêu?,"1,00",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,7.097,0,0,0
+Q068,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số tải trọng của hoạt tải ở trạng thái giới hạn Mỏi I là bao nhiêu?,"1,50",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,3.699,0,0,0
+Q069,Tra_cuu,C4_Hybrid_Rerank_Threshold,Khối lượng riêng của bê tông tỷ trọng thường dùng để tính tĩnh tải trong TCVN 11823-3:2017 là bao nhiêu?,"2400 kg/m3 (hoặc 2450 kg/m3 khi có cốt thép, tương đương 24-24,5 kN/m3).","Khối lượng riêng của bê tông thường được quy định như sau:
+- Bê tông thường với $f'_c \le 35\text{ MPa}$: $2320\text{ kg/m}^3$
+- Bê tông thường với $35 < f'_c \le 105\text{ MPa}$: $2240 + 2,29f'_c\text{ kg/m}^3$
+
+(Nguồn: TCVN 11823:2017, 5.1 TĨNH TẢI DC, DW VÀ EV)",1.084,0,0,1
+Q070,Tra_cuu,C4_Hybrid_Rerank_Threshold,Khối lượng riêng của lớp phủ bê tông nhựa trong TCVN 11823-3:2017 là bao nhiêu?,2250 kg/m3.,"Khối lượng riêng của lớp phủ bê tông nhựa là $2250 \text{ kg/m}^3$. (Nguồn: TCVN 11823:2017, Điều/Mục: 5.1 TĨNH TẢI DC, DW VÀ EV)",0.042,1,0,0
+Q071,Tra_cuu,C4_Hybrid_Rerank_Threshold,Lực va chạm của xe cộ (CT) vào trụ cầu không được bảo vệ theo TCVN 11823-3:2017 có trị số bằng bao nhiêu?,2670 kN đặt ở độ cao 1500 mm trên mặt đất.,"Trừ khi được bảo vệ như quy định trong Điều 6.5.1, mố trụ đặt trong phạm vi cách mép lòng đường bộ 9000 mm hay trong phạm vi 15000 mm đến tim đường sắt đều phải thiết kế chịu một va lực tĩnh tương đương là 1.800.000N tác dụng ở bất kỳ hướng nào trong mặt phẳng nằm ngang, cách mặt đất 1200 mm.
+
+(Nguồn: TCVN 11823:2017, Điều 6.5.2)",4.536,0,0,1
+Q072,Tra_cuu,C4_Hybrid_Rerank_Threshold,Bề rộng một làn xe thiết kế tiêu chuẩn theo TCVN 11823-3:2017 là bao nhiêu?,"3600 mm (3,6 m), phần bề rộng chịu tải là 3000 mm.",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,3.996,0,0,0
+Q073,Tra_cuu,C4_Hybrid_Rerank_Threshold,Giới hạn độ võng do hoạt tải đối với cầu đường bộ nói chung (không có người đi bộ) theo TCVN 11823-2:2017 là bao nhiêu?,L / 800 (với L là chiều dài nhịp).,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,4.541,0,0,0
+Q074,Tra_cuu,C4_Hybrid_Rerank_Threshold,Giới hạn độ võng do hoạt tải đối với cầu có người đi bộ theo TCVN 11823-2:2017 là bao nhiêu?,L / 1000.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,6.552,0,0,0
+Q075,Tra_cuu,C4_Hybrid_Rerank_Threshold,Giới hạn độ võng do hoạt tải đối với nhịp hẫng (công xôn) không có người đi bộ là bao nhiêu?,L / 300 (có người đi bộ là L / 375).,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,0.041,0,0,0
+Q076,Tra_cuu,C4_Hybrid_Rerank_Threshold,Cường độ chịu nén thiết kế tối thiểu của bê tông kết cấu thường dùng cho cầu theo TCVN 11823-5:2017 là bao nhiêu?,Không nhỏ hơn 16 MPa (thông thường từ 28 MPa trở lên đối với kết cấu dự ứng lực).,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,4.743,0,0,0
+Q077,Tra_cuu,C4_Hybrid_Rerank_Threshold,Mô đun đàn hồi của cốt thép thường Es trong TCVN 11823-5:2017 được lấy bằng bao nhiêu?,200.000 MPa.,"Mô đun đàn hồi, $E_s$, của cốt thép có cường độ tới 690 MPa phải lấy bằng 200 000 MPa (Nguồn: TCVN 11823:2017, Điều 4.3.2).",9.367,1,1,0
+Q078,Tra_cuu,C4_Hybrid_Rerank_Threshold,Mô đun đàn hồi của tao cáp dự ứng lực Ep trong TCVN 11823-5:2017 được lấy bằng bao nhiêu?,197.000 MPa.,"Mô đun đàn hồi của tao cáp dự ứng lực $E_p$ được lấy bằng 197 000 MPa. (Nguồn: TCVN 11823:2017, Điều 4.4.2)",8.79,1,1,0
+Q079,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số sức kháng φ đối với cấu kiện bê tông cốt thép chịu uốn kiểm soát kéo là bao nhiêu?,"0,90.","Hệ số sức kháng $\phi$ đối với uốn và kéo bê tông cốt thép là 0,90.
+
+(Nguồn: 22TCN 272-05, Điều 13.6.1; (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017))",5.126,1,1,0
+Q080,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số sức kháng φ đối với cấu kiện bê tông cốt thép dự ứng lực chịu uốn kiểm soát kéo là bao nhiêu?,"1,00.","Hệ số sức kháng $\phi$ đối với uốn và kéo bê tông cốt thép dự ứng lực là 1,00.
+
+(Nguồn: 22TCN 272-05, Điều/Mục: 13.6. Hệ số sức kháng)
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",6.367,1,0,0
+Q081,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số sức kháng φ đối với cấu kiện bê tông cốt thép chịu cắt và xoắn (bê tông thường) là bao nhiêu?,"0,90.","Hệ số sức kháng $\phi$ đối với cấu kiện bê tông cốt thép chịu cắt và xoắn (bê tông tỷ trọng thông thường) là **0,90**.
+
+(Nguồn: 22TCN 272-05, Điều 13.6; Điều 5.5.4.2.1) 
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",3.821,1,0,1
+Q082,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số sức kháng φ đối với cấu kiện thép chịu uốn theo TCVN 11823-6:2017 là bao nhiêu?,"1,00.",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,7.305,0,0,0
+Q083,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số sức kháng φ đối với cấu kiện thép chịu cắt theo TCVN 11823-6:2017 là bao nhiêu?,"1,00.",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,5.72,0,0,0
+Q084,Tra_cuu,C4_Hybrid_Rerank_Threshold,Hệ số sức kháng φ đối với cấu kiện thép chịu nén dọc trục là bao nhiêu?,"0,95.","Hệ số sức kháng đối với nén dọc trục, chỉ cho thép lấy bằng $\phi_c = 0,90$. 
+
+(Nguồn: 22TCN 272-05, Điều 6.5.4.2)
+(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)",7.258,0,0,1
+Q085,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều dày tối thiểu của bản mặt cầu bê tông cốt thép (không tính lớp hao mòn) theo TCVN 11823-9:2017 là bao nhiêu?,175 mm.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,3.83,0,0,0
+Q086,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều dày lớp bê tông bảo vệ cốt thép tối thiểu cho đáy bản mặt cầu không tiếp xúc trực tiếp môi trường xâm thực là bao nhiêu?,25 mm (mặt trên bản mặt cầu thông thường là 50 mm hoặc 60 mm).,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,3.151,0,0,0
+Q087,Tra_cuu,C4_Hybrid_Rerank_Threshold,Khoảng cách tim đến tim tối thiểu giữa các cọc khoan nhồi theo TCVN 11823-10:2017 là bao nhiêu?,"Không nhỏ hơn 2,5 lần đường kính cọc (2,5D).",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,5.35,0,0,0
+Q088,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều cao tối thiểu của lan can người đi bộ trên cầu theo TCVN 11823-13:2017 là bao nhiêu?,1070 mm.,"Chiều cao nhỏ nhất của lan can đường người đi bộ phải là 1070 mm tính từ mặt đường người đi bộ. (Nguồn: TCVN 11823:2017, Điều/Mục: 8.1 HÌNH HỌC)",8.261,1,1,0
+Q089,Tra_cuu,C4_Hybrid_Rerank_Threshold,Chiều cao tối thiểu của lan can xe đạp trên cầu theo TCVN 11823-13:2017 là bao nhiêu?,1070 mm (hoặc 1370 mm tùy điều kiện tốc độ và an toàn).,"Chiều cao của lan can đường xe đạp không được nhỏ hơn 1070 mm đo từ bề mặt đường xe đạp lăn bánh. (Nguồn: TCVN 11823:2017, Mục 9.2)",7.4,1,1,0
+Q090,Tra_cuu,C4_Hybrid_Rerank_Threshold,"Trong TCVN 11823-14:2017, gối cầu cao su cốt thép (elastomeric bearing) được phân thành mấy loại chính?","Gồm gối cao su không cốt thép, gối cao su cốt sợi vải/thủy tinh và gối cao su cốt bản thép.",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,2.513,0,0,0
+Q091,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, xe hai trục thiết kế gồm hai trục nặng bao nhiêu kN?","Mỗi trục 110 kN, cách nhau 1200 mm. (Bắt buộc ghi chú 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Xe hai trục thiết kế gồm một cặp trục 110.000N (tương đương 110 kN).
+
+(Nguồn: 22TCN 272-05, Điều 3.6.1.2.3. (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017))",10.36,1,1,0
+Q092,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,Tiêu chuẩn 22TCN 272-05 hiện nay còn hiệu lực để áp dụng thiết kế cầu mới không?,"Không, 22TCN 272-05 đã hết hiệu lực và được thay thế bởi bộ tiêu chuẩn TCVN 11823:2017.","Không, tiêu chuẩn 22TCN 272-05 đã hết hiệu lực và được thay thế bởi TCVN 11823:2017. (Nguồn: 22TCN 272-05, Tiêu đề nguồn).
+
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",4.58,1,1,0
+Q093,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, phạm vi áp dụng của tiêu chuẩn thiết kế cầu là gì?","Dùng cho thiết kế, đánh giá và khôi phục cầu cố định. (Bắt buộc cảnh báo đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Các quy định của Bộ Tiêu chuẩn nhằm dùng cho các công tác thiết kế, đánh giá và khôi phục các cầu cố định và cầu di động trên tuyến đường bộ; tuy nhiên không bao hàm các khía cạnh an toàn của cầu di động cho các loại xe cơ giới, xe điện, xe đặc biệt và người đi bộ. Các quy định không dùng cho các cầu dành riêng cho đường sắt, đường sắt nội đô (rail-transit) hoặc công trình công cộng (với các cầu loại đó, các quy định của Tiêu chuẩn có thể được áp dụng nếu có thêm những Tiêu chuẩn thiết kế bổ sung khi cần thiết). (Nguồn: 22TCN 272-05, Điều 1.1. Phạm vi) 
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",8.334,1,1,0
+Q094,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,So sánh tuổi thọ thiết kế cầu giữa 22TCN 272-05 và TCVN 11823:2017?,"22TCN 272-05 (đã hết hiệu lực) quy định tuổi thọ thiết kế là 75 năm, còn TCVN 11823:2017 nâng lên 100 năm.",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,6.652,0,0,0
+Q095,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, trọng lượng các trục của xe tải thiết kế HL-93 là bao nhiêu?","Trục trước 35 kN, hai trục sau mỗi trục 145 kN. (Lưu ý 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Theo 22TCN 272-05, trọng lượng các trục của xe tải thiết kế gồm các trục 35 kN, 145 kN và 145 kN (Lưu ý: Trọng lượng trục có thể được nhân với hệ số 0,50 hoặc 0,65 đối với các cầu trên các tuyến đường cấp IV và thấp hơn theo quyết định của Chủ đầu tư). (Nguồn: 22TCN 272-05, Điều 3.6.1.2.2) (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017).",9.233,1,1,0
+Q096,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, tải trọng làn thiết kế có cường độ bằng bao nhiêu?","9,3 N/mm phân bố đều theo chiều dọc. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Tải trọng làn thiết kế gồm tải trọng 9,3N/mm phân bố đều theo chiều dọc. (Nguồn: 22TCN 272-05, _3.6.1.2.4. Tải trọng làn thiết kế_)
+
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",9.1,1,1,0
+Q097,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, hệ số xung kích IM cho trạng thái giới hạn mỏi và các trạng thái giới hạn khác là bao nhiêu?",15% cho mỏi và 33% cho các trạng thái giới hạn khác (75% cho mối nối bản mặt cầu). (Cảnh báo 22TCN 272-05 đã hết hiệu lực).,"Theo 22TCN 272-05, hệ số xung kích IM được quy định cho các cấu kiện khác (ngoừi mối nối bản mặt cầu) như sau: đối với trạng thái giới hạn mỏi và giòn là 15%, và đối với tất cả các trạng thái giới hạn khác là 25%. (Nguồn: 22TCN 272-05, Điều/Mục: 3.6.2.1. Tổng quát). (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)",7.83,0,1,1
+Q098,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,Hệ số làn xe m trong 22TCN 272-05 có khác gì so với TCVN 11823-3:2017 không?,"Giống nhau (1 làn: 1,20; 2 làn: 1,00; 3 làn: 0,85; >=4 làn: 0,65). (Lưu ý 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Hệ số làn xe $m$ ứng với các số làn chất tải trong 22TCN 272-05 và TCVN 11823:2017 hoàn toàn giống nhau, cụ thể:
+- 1 làn: 1,20
+- 2 làn: 1,00
+- 3 làn: 0,85
+- > 3 làn: 0,65
+
+(Nguồn: 22TCN 272-05, Bảng TCN3.6.1.1.2-1 và TCVN 11823:2017, Bảng 7). (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017).",5.321,1,1,0
+Q099,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, lực va chạm của xe cộ vào trụ cầu (CT) được quy định bằng bao nhiêu kN?",1800 kN đặt ở độ cao 1200 mm (trong khi TCVN 11823-3:2017 tăng lên 2670 kN ở độ cao 1500 mm). (Cảnh báo 22TCN 272-05 đã hết hiệu lực).,"Mố trụ đặt trong phạm vi cách mép lòng đường bộ 9000 mm hay trong phạm vi 15000 mm đến tim đường sắt phải thiết kế cho một lực tĩnh tương đương là 1.800.000N (tương đương 1.800 kN) tác dụng ở bất kỳ hướng nào trong mặt phẳng nằm ngang, cách mặt đất 1200 mm. (Nguồn: 22TCN 272-05, Điều 3.6.5.2)
+
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",4.591,1,0,0
+Q100,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, hệ số tải trọng của hoạt tải LL ở trạng thái giới hạn Cường độ I là bao nhiêu?","1,75. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Theo 22TCN 272-05, hệ số tải trọng của hoạt tải LL ở trạng thái giới hạn Cường độ I là 1,75. (Nguồn: 22TCN 272-05, Bảng 3.4.1-1- Tổ hợp và hệ số tải trọng)
+
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",5.634,1,1,0
+Q101,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,So sánh hệ số tải trọng hoạt tải ở trạng thái giới hạn Mỏi giữa 22TCN 272-05 và TCVN 11823-3:2017?,"22TCN 272-05 (đã hết hiệu lực) chỉ có 1 tổ hợp Mỏi với hệ số 0,75; TCVN 11823-3:2017 tách thành Mỏi I (1,50) và Mỏi II (0,75).",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,2.623,0,0,0
+Q102,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, tải trọng người đi bộ PL trên lề người đi có giá trị bằng bao nhiêu?","3,0 x 10^-3 MPa (3,0 kN/m2). (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,2.591,0,0,0
+Q103,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, lực hãm xe BR được tính bằng bao nhiêu phần trăm trọng lượng trục?","25% trọng lượng trục của xe tải hoặc xe hai trục thiết kế. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Lực hãm được lấy bằng 25% của trọng lượng các trục xe tải hay xe hai trục thiết kế cho mỗi làn đường. 
+
+(Nguồn: 22TCN 272-05, Điều 3.6.4)
+(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)",9.946,1,1,0
+Q104,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, giới hạn độ võng do hoạt tải đối với cầu có người đi bộ là bao nhiêu?","L / 1000. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,3.309,0,0,0
+Q105,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, giới hạn độ võng do hoạt tải đối với cầu thông thường không có người đi bộ là bao nhiêu?","L / 800. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,1.077,0,0,0
+Q106,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, hệ số sức kháng φ cho cấu kiện bê tông cốt thép chịu uốn là bao nhiêu?","0,90. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Theo 22TCN 272-05, hệ số sức kháng $\phi$ dùng cho uốn và kéo bê tông cốt thép là 0,90. 
+
+(Nguồn: 22TCN 272-05, Điều/Mục 13.6. Hệ số sức kháng)
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",7.998,1,0,1
+Q107,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, hệ số sức kháng φ cho cấu kiện bê tông dự ứng lực chịu uốn là bao nhiêu?","1,00. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Theo 22TCN 272-05, hệ số sức kháng $\phi$ dùng cho uốn và kéo bê tông cốt thép dự ứng lực là 1,00.
+
+(Nguồn: 22TCN 272-05, Mục 13.6; (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017))",8.201,1,0,0
+Q108,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, mô đun đàn hồi của cốt thép thường Es lấy bằng bao nhiêu?","200.000 MPa. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Mô đun đàn hồi, $E_s$, của cốt thép phải lấy bằng 200 000 MPa (Nguồn: 22TCN 272-05, Điều/Mục: 5.4.3.2. Mô đun đàn hồi).
+
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",10.754,1,1,0
+Q109,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, chiều dày tối thiểu của bản mặt cầu bê tông cốt thép là bao nhiêu?","175 mm. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Theo quy định, chiều dày bản tối thiểu của bản mặt cầu không được ít hơn 175mm ngoại trừ lớp mặt chịu tổn thất do mài mòn nếu có (Nguồn: 22TCN 272-05, Điều 9.7.2.4). (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017).",7.625,1,0,1
+Q110,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, hệ số sức kháng φ cho cấu kiện thép chịu uốn và chịu cắt là bao nhiêu?","Đều bằng 1,00. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Theo 22TCN 272-05, hệ số sức kháng đối với uốn là $\phi_f = 1,00$ và đối với cắt là $\phi_v = 1,00$. 
+
+(Nguồn: 22TCN 272-05, Điều 6.5.4.2)
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",8.785,1,1,0
+Q111,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, hệ số sức kháng φ cho cấu kiện thép chịu nén dọc trục là bao nhiêu?","0,90 (trong khi TCVN 11823-6:2017 nâng lên 0,95). (Cảnh báo 22TCN 272-05 đã hết hiệu lực).","Theo 22TCN 272-05, hệ số sức kháng $\phi$ đối với nén dọc trục, chỉ cho thép là $\phi_c = 0,90$. 
+
+(Nguồn: 22TCN 272-05, Điều 6.5.4.2) (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)",9.012,1,1,0
+Q112,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, hệ số tải trọng lớn nhất và nhỏ nhất của tĩnh tải DC ở Cường độ I là bao nhiêu?","1,25 và 0,90. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,3.476,0,0,0
+Q113,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, hệ số tải trọng lớn nhất và nhỏ nhất của lớp phủ DW ở Cường độ I là bao nhiêu?","1,50 và 0,65. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Theo tài liệu, hệ số tải trọng lớn nhất và nhỏ nhất của lớp phủ mặt cầu và các tiện ích (DW) lần lượt là 1,50 và 0,65.
+
+(Nguồn: 22TCN 272-05, Bảng 3.4.1-2)
+
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",3.302,1,1,0
+Q114,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, bề rộng làn xe thiết kế tiêu chuẩn là bao nhiêu mm?","3600 mm. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Theo quy định, trong trường hợp bề rộng làn xe nhỏ hơn 3500mm thì số làn xe thiết kế lấy bằng số làn giao thông và bề rộng làn xe thiết kế phải lấy bằng bề rộng làn giao thông (Nguồn: 22TCN 272-05, Mục 3.6.1.1.1). (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)",8.82,0,1,0
+Q115,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, chiều cao tối thiểu của lan can người đi bộ trên cầu là bao nhiêu?","1070 mm. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Theo 22TCN 272-05, chiều cao nhỏ nhất của lan can đường người đi bộ phải là 1060 mm được đo trên mặt đường người đi bộ. 
+(Nguồn: 22TCN 272-05, Điều 13.8.1)
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",7.372,0,1,1
+Q116,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, khoảng cách tối thiểu giữa tim các cọc đóng hoặc cọc khoan nhồi là bao nhiêu?","Không nhỏ hơn 2,5 lần đường kính cọc (hoặc 750 mm). (Cảnh báo 22TCN 272-05 đã hết hiệu lực).","Khoảng cách tim-đến-tim của cọc khoan phải lớn hơn 3.0 lần đường kính hoặc khoảng cách yêu cầu nhằm tránh ảnh hưởng giữa các cọc lân cận, lấy trị số lớn hơn. 
+(Nguồn: 22TCN 272-05, 10.8.1.6). (Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)",7.211,0,1,1
+Q117,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, phương trình trạng thái giới hạn cơ bản có bao gồm hệ số điều chỉnh tải trọng ηi không?","Có, ηi = ηD * ηR * ηI >= 0,95. (Cảnh báo 22TCN 272-05 đã hết hiệu lực, thay thế bởi TCVN 11823:2017).","Tổng ứng lực tính toán được lấy theo phương trình: $Q = \sum \eta_i \gamma_i Q_i$, trong đó $\eta_i$ là hệ số điều chỉnh tải trọng lấy theo Điều 1.3.2. (Nguồn: 22TCN 272-05, Điều 3.4.1. Hệ số tải trọng và tổ hợp tải trọng).
+
+*(Lưu ý: 22TCN 272-05 đã hết hiệu lực, được thay thế bởi TCVN 11823:2017)*",7.202,1,0,0
+Q118,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, các trạng thái giới hạn trong thiết kế cầu gồm mấy nhóm chính?","4 nhóm: Sử dụng, Mỏi và đứt gãy, Cường độ, và Đặc biệt. (Cảnh báo 22TCN 272-05 đã hết hiệu lực).",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,4.18,0,0,0
+Q119,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,Bộ tiêu chuẩn nào đã chính thức thay thế 22TCN 272-05 trong thiết kế cầu đường bộ tại Việt Nam?,Bộ tiêu chuẩn quốc gia TCVN 11823:2017 (gồm 14 phần).,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,2.853,0,0,0
+Q120,Hieu_luc_So_sanh,C4_Hybrid_Rerank_Threshold,"Khi thiết kế dự án cầu mới hiện nay, có được phép dùng 22TCN 272-05 làm căn cứ pháp lý chính không?","Không, vì 22TCN 272-05 đã hết hiệu lực và được thay thế bởi TCVN 11823:2017.",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,2.983,0,0,0
+Q121,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 5729:2012, tốc độ thiết kế tối đa của đường ô tô cao tốc là bao nhiêu?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 5729:2012 không có trong cơ sở dữ liệu).,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,-0.167,1,1,0
+Q122,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,Quy định về khoảng cách an toàn đường sắt tốc độ cao 350 km/h trong TCVN 11823:2017 là bao nhiêu?,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 11823:2017 chỉ áp dụng cho cầu đường bộ).,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,-0.522,1,1,0
+Q123,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,Định mức cấp phối bê tông nhựa nóng C12.5 theo TCVN 8819:2011 quy định độ rỗng dư bao nhiêu?,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,"Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 11823:2017, TCVN 4054:2005, 22TCN 272-05).",-4.435,1,1,0
+Q124,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,Chiều dày tối thiểu của lớp phủ epoxy chống thấm sàn nhà vệ sinh chung cư theo TCVN 4054:2005 là bao nhiêu?,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,2.119,1,1,0
+Q125,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 211-06, mô đun đàn hồi yêu cầu Eyc của mặt đường cấp cao A1 trên đường cấp III là bao nhiêu MPa?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (22TCN 211-06 không có trong cơ sở dữ liệu).,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,2.505,1,1,0
+Q126,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 8859:2011, độ chặt lu lèn tối thiểu K của lớp móng cấp phối đá dăm loại I là bao nhiêu?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,1.651,1,1,0
+Q127,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 5574:2018, hàm lượng cốt thép tối thiểu trong dầm nhà cao tầng là bao nhiêu phần trăm?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,-1.58,1,1,0
+Q128,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 2737:2023, tải trọng sử dụng tiêu chuẩn của sàn phòng họp và văn phòng là bao nhiêu kN/m2?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,"Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 11823:2017, TCVN 4054:2005, 22TCN 272-05).",-3.068,1,1,0
+Q129,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,Chiều dài đường cất hạ cánh tối thiểu cho máy bay Boeing 787 theo tiêu chuẩn sân bay ICAO trong TCVN 4054:2005 là bao nhiêu?,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,2.897,1,1,0
+Q130,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 11820-1:2017, chiều sâu nước trước bến cho tàu container 50.000 DWT là bao nhiêu mét?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,-0.598,1,1,0
+Q131,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,Quy định về mức phạt vi phạm tốc độ trên đường bộ theo Nghị định 168/2024/NĐ-CP là bao nhiêu?,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,"Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 11823:2017, TCVN 4054:2005, 22TCN 272-05).",-5.155,1,1,0
+Q132,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 9362:2012, hệ số an toàn ổn định trượt của móng nông nhà công nghiệp là bao nhiêu?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,"Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 11823:2017, TCVN 4054:2005, 22TCN 272-05).",-2.022,1,1,0
+Q133,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 9386:2012, hệ số ứng xử q của khung bê tông cốt thép nhà dân dụng cấp dẻo cao là bao nhiêu?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,"Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 11823:2017, TCVN 4054:2005, 22TCN 272-05).",-2.048,1,1,0
+Q134,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,Định mức dự toán nhân công lắp dựng ván khuôn dầm cầu theo Thông tư 12/2021/TT-BXD là bao nhiêu công/100m2?,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,"Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 11823:2017, TCVN 4054:2005, 22TCN 272-05).",-3.442,1,1,0
+Q135,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 4054:2005, công suất định mức của trạm sạc xe điện nhanh DC trên trạm dừng nghỉ là bao nhiêu kW?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,-0.652,1,1,0
+Q136,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 11823:2017, quy trình bảo dưỡng động cơ diesel tàu hỏa kéo toa hành khách gồm những bước nào?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,1.234,1,1,0
+Q137,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 7957:2008, độ dốc tối thiểu của cống thoát nước thải sinh hoạt đường kính D300 là bao nhiêu?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,-0.373,1,1,0
+Q138,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 3890:2023, khoảng cách tối đa giữa các bình chữa cháy xách tay trong tầng hầm chung cư là bao nhiêu?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,"Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 11823:2017, TCVN 4054:2005, 22TCN 272-05).",-2.541,1,1,0
+Q139,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 13592:2022, nhiệt độ lu lèn tối thiểu của hỗn hợp bê tông nhựa rỗng thoát nước là bao nhiêu độ C?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,"Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 11823:2017, TCVN 4054:2005, 22TCN 272-05).",-3.196,1,1,0
+Q140,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 4054:2005, mức thuế giá trị gia tăng (VAT) áp dụng cho hợp đồng tư vấn thiết kế đường là bao nhiêu phần trăm?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,-0.499,1,1,0
+Q141,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 11823:2017, chiều dày tối thiểu của tấm pin năng lượng mặt trời lắp trên mái nhà xưởng là bao nhiêu?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,2.932,1,1,0
+Q142,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo QCVN 41:2019/BGTVT, kích thước đường kính biển báo cấm trên đường cao tốc là bao nhiêu mm?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,"Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 11823:2017, TCVN 4054:2005, 22TCN 272-05).",-2.727,1,1,0
+Q143,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 9394:2012, sai số cho phép về độ nghiêng khi ép cọc bê tông cốt thép nhà dân là bao nhiêu phần trăm?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,"Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu (TCVN 11823:2017, TCVN 4054:2005, 22TCN 272-05).",-3.215,1,1,0
+Q144,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 4453:1995, thời gian bảo dưỡng ẩm tối thiểu cho bê tông móng nhà dân dụng là bao nhiêu ngày?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,-1.346,1,1,0
+Q145,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 11823:2017, tiêu chuẩn thiết kế đường ống dẫn dầu khí ngoài khơi ở độ sâu 500 m quy định áp suất bao nhiêu?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,0.16,1,1,0
+Q146,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 4054:2005, diện tích tối thiểu của một căn hộ chung cư thương mại là bao nhiêu m2?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,4.288,1,1,0
+Q147,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 10304:2014, phương pháp tính sức chịu tải cọc theo kết quả thí nghiệm xuyên tĩnh CPT cho nhà cao tầng là gì?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,1.935,1,1,0
+Q148,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 11823:2017, quy định về tốc độ gió tối đa để vận hành tuabin điện gió ngoài khơi là bao nhiêu m/s?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,-0.078,1,1,0
+Q149,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo 22TCN 272-05, quy trình lập hồ sơ mời thầu qua mạng đấu thầu quốc gia gồm bao nhiêu ngày?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,-1.326,1,1,0
+Q150,Ngoai_pham_vi,C4_Hybrid_Rerank_Threshold,"Theo TCVN 4054:2005, công thức tính chỉ số hoàn vốn nội bộ IRR của dự án BOT giao thông là gì?",Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,Không tìm thấy thông tin trong các tiêu chuẩn đã tra cứu.,0.149,1,1,0

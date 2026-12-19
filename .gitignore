@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+.vscode/
+Microsoft VS Code/
+data/raw/
+data/qdrant_db_baseline/

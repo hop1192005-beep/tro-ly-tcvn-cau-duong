@@ -1,0 +1,5 @@
+﻿Cau_hinh,So_cau,Ty_le_dung (%),Trich_dan_chuan (%),Ty_le_bia_dat (%)
+C1_Baseline_Fixed,150,62.0,58.7,14.0
+C2_Structure_Vector,150,62.0,45.3,20.7
+C3_Hybrid_BM25_Vector,150,74.7,48.7,21.3
+C4_Hybrid_Rerank_Threshold,150,70.0,45.3,24.0
